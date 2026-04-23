@@ -1,0 +1,6 @@
+{
+  "name": "DAG Visualizer",
+  "description": "Visualize 3-Address Code and Directed Acyclic Graphs (DAG) for compiler design optimization concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
